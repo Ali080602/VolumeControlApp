@@ -1,0 +1,10 @@
+<resources>
+    <color name="accent_primary">#8AB4F8</color>
+    <color name="surface_bg">#111318</color>
+    <color name="card_bg">#1C1F26</color>
+    <color name="card_stroke">#2E333D</color>
+    <color name="tip_bg">#1B2A41</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="ic_launcher_bg">#1A73E8</color>
+</resources>
